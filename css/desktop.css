@@ -1,0 +1,396 @@
+
+a{
+  text-decoration: none;
+}
+body {
+  background-color: rgb(0, 0, 0);
+  font-family: "Jacques Francois", "Krona One", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.container {
+  width: 100%;
+  margin: 0 auto;
+  padding: 40px;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+}
+.logo {
+  text-decoration: none;
+  font-family: "Krona One";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 30px;
+  color: #ff4da6;
+}
+.white {
+  color: #ccc;
+}
+.hi {
+  color: #ff4da6;
+  font-family: "Krona One";
+}
+.navigation {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+ width: 75%;
+}
+
+.navigation_list {
+  display: flex;
+  list-style: none;
+  justify-content: space-between; width: 75%;
+}
+.navigation_items {
+  color: aliceblue;
+  font-size: 32px;
+  text-decoration: none;
+}
+/* .navigation_item:not(:last-child) {
+  margin-right: 10%;
+} */
+.hi {
+  color: #ff4da6;
+  margin-bottom: 10px;
+}
+
+.h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+  color: #ccc;
+}
+
+h1 span {
+  color: #ff4da6;
+}
+
+.description {
+  color: #ccc;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.sumbit {
+  display: inline-block;
+  padding: 13px 40px;
+  border: 2px solid #ff4da6;
+  color: #ffffff;
+  text-decoration: none;
+  margin-bottom: 50px;
+  background-color: #010101;
+  margin: 50px;
+  font-size: 40px;
+  font-family: "Krona One";
+}
+.sumbit:hover {
+  background: #ff4da6;
+  color: black;
+}
+
+.hero {
+  padding-top: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.imagesonya {
+  width: 300px;
+  border-radius: 10px;
+  background-color: #010101;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+  display: block;
+  margin: 0 auto;
+  margin-left: 100px;
+}
+.myname {
+  color: #ccc;
+}
+
+.about-section h2 {
+  font-size: 28px;
+}
+h3 {
+  color: white;
+}
+.placeholder-text {
+  color: #ccc;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #0d0d0d;
+  color: white;
+}
+
+.about {
+  display: flex;
+  justify-content: space-between;
+  padding: 60px 8%;
+  flex-wrap: wrap;
+}
+
+.about-left p {
+  margin: 8px 0;
+  font-size: 18px;
+}
+
+.download {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 20px 60px;
+  border: 2px solid #ff4da6;
+  color: #ff4da6;
+  text-decoration: none;
+  font-weight: bold;
+  width: 373px;
+  font-size: 30px;
+  margin-top: 15px;
+}
+.download:hover {
+  background: #ff4da6;
+  color: black;
+}
+
+.btn:hover {
+  background: #ff4da6;
+  color: black;
+}
+
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  width: 80%;
+}
+
+.stat-box {
+  padding: 15px 0;
+  background: rgb(40, 37, 37);
+  text-align: center;
+  margin-right: 10px;
+  width: calc(100% / 2.2);
+  margin-bottom: 20px;
+}
+
+
+
+
+
+.stat-box h2 {
+  color: #ff4da6;
+  font-size: 32px;
+  margin: 0;
+}
+
+.stat-box p {
+  margin-top: 8px;
+  font-size: 24px;
+  color: #ccc;
+}
+
+/* SKILLS */
+
+.skills {
+  text-align: center;
+  padding: 60px 8%;
+  margin-bottom: 20px;
+}
+
+.section-title {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.section-title span {
+  color: #ff4da6;
+}
+
+.skills-boxes {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.skill {
+  border: 2px solid #ff4da6;
+  padding: 20px 60px;
+  font-size: 20px;
+  font-weight: bold;
+  width: 335px;
+  margin-bottom: 50px;
+  margin-right: 30px;
+}
+
+.skill:hover {
+  background: #ff4da6;
+  color: black;
+}
+
+.projects {
+  display: flex;
+  flex-direction: column;
+  margin-top: 50px;
+}
+
+.if-project__paragraph {
+  color: #ffffff;
+  font-family: "Bangers", system-ui;
+  font-size: 24px;
+  margin-bottom: 20px;
+  text-align: center;
+
+}
+.submit_git {
+  background-color: black;
+  border: 2px solid #ff4da6;
+  padding: 20px 60px;
+ 
+  width: 335px;
+  margin-bottom: 50px;
+  margin-right: 30px;
+ 
+  padding-top: 20px;
+
+}
+.submit_git a{
+   font-size: 20px;
+  font-weight: bold; 
+  color: white;
+}
+
+.submit_git:hover{
+  background-color: #ff4da6;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 45%;
+}
+.if-project {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-bottom: 40px;
+}
+.if{
+  width: 50%;
+}
+
+.h4 {
+  font-size: 70px;
+  text-align: center;
+  color: #ccc;
+  font-family: Jacques Francois;
+}
+
+h4 span {
+  color: #ff4da6;
+  
+}
+.h5 {
+  font-size: 30px;
+  text-align: left;
+  color: #ccc;
+  font-family: Jacques Francois;
+  margin-left: 40px;
+}
+.h5p {
+  font-size: 25px;
+  text-align: left;
+  color: #ccc;
+  font-family: Jacques Francois;
+  margin-left: 40px;
+}
+.h5_2{
+font-size: 36px;
+  text-align: left;
+  color: #ccc;
+  font-family: Jacques Francois;
+  margin-left: 40px;
+  margin-top: 20px;
+}
+.h5_2p{
+  font-size: 36px;
+  text-align: left;
+  color: #ff4da6;
+  font-family: Inria Sans;
+  margin-left: 40px;
+  margin-top: 30px;
+}
+.h5_3{
+font-size: 36px;
+  text-align: left;
+  color: #ccc;
+  font-family: Jacques Francois;
+  margin-left: 40px;
+  margin-top: 20px;
+}
+.h5_3p{
+  font-size: 36px;
+  text-align: left;
+  color: #ccc;
+  font-family: Inria Sans;
+  margin-left: 40px;
+  margin-top: 30px;
+}
+
+.h5_4{
+font-size: 36px;
+  text-align: left;
+  color: #ccc;
+  font-family: Jacques Francois;
+  margin-left: 40px;
+  margin-top: 20px;
+}
+.h5_4p{
+  font-size: 36px;
+  text-align: left;
+  color: #ccc;
+  font-family: Inria Sans;
+  margin-left: 40px;
+  margin-top: 30px;
+}
+
+
+
+
+
+.footer {
+}
+
+.footertext {
+  width: 100%;
+  height: 106px;
+
+  background: rgba(27, 27, 27, 0.7);
+  border-radius: 20px;
+  padding-left: 70px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.footertext::placeholder {
+  font-family: "Inria Sans";
+  font-style: normal;
+  font-weight: 400px;
+  font-size: 36px;
+  line-height: 43px;
+  color: #ff00b3;
+}
+form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 20px;
+}
+label {
+  width: 90%;
+}

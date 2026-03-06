@@ -1,0 +1,120 @@
+@media (min-width: 768px) and (max-width: 1024px) {
+  .container {
+    padding: 30px;
+  }
+
+  .h4 {
+    font-size: 40px;
+  }
+  .footer {
+    width: 90%;
+  }
+  .navigation {
+    display: flex;
+    justify-content: space-around;
+  }
+
+  .header {
+    align-items: center;
+  }
+.navigation_items{
+  font-size: 24px;
+}
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-content {
+    margin-bottom: 40px;
+  }
+
+  .h1 {
+    font-size: 40px;
+  }
+
+  .sumbit {
+    font-size: 28px;
+    margin: 30px auto;
+  }
+
+  .imagesonya {
+    width: 260px;
+    margin: 0 auto;
+  }
+
+  .about {
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 5%;
+  }
+
+  .about-left {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+
+  .download {
+    margin: 30px auto;
+    display: block;
+  }
+
+  .stats {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .stat-box {
+    width: 45%;
+    margin: 10px;
+  }
+
+  .skills-boxes {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .skill {
+    width: 80%;
+    margin-right: 0;
+  }
+
+  .project {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+
+  .if-project {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: space-between;
+  }
+ 
+  .if {
+    width: 100%;
+    max-width: 300px;
+    margin-bottom: 20px;
+  }
+
+  .if-project__paragraph {
+    width: 300px;
+    font-size: 16px;
+    font-weight: 400;
+    text-align: left;
+
+  }
+
+  .submit_git {
+    width: 90%;
+    font-size: 10%;
+    padding: 10px;
+  }
+  .if-project__h1{
+    font-size: 20px;
+  }
+  .info{
+    width: 100%;
+  }
+}
